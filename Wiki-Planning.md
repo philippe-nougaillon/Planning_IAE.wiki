@@ -1,0 +1,12 @@
+# Nouveautés de la 4.2
+
+* Nouveau cours : Une fois la date, la durée, la formation et l'intervenant renseigné, la liste des salles affiche que les salles disponibles.
+* Action Intervertir (Échanger facilement les intervenants ou les salles entre deux cours)
+* Notification des étudiants d'une formation quand il y a un changement de cours. (Cochez 'Notifier les étudiants ?' lors de la modification du cours)
+* Le planning d'un intervenant ou d'une formation peut être connecté à son Google Calendar. Pour ce faire, allez dans Calendar/Autre agenda/à partir de l’URL/ puis collez l'url produit lors de l'export des cours au format Calendirer (ICS)
+* Fermeture, on peut donner un nom à une période de fermeture
+* Nouvelle Saison: Choix d’une salle pour l’ensemble des cours créés
+* Vue occupation des salles : Regroupement des salles par BLOC (les extérieurs sont regroupés ensemble) 
+* Affiche le nombre d'étudiants dans le nom de la formation
+* Amélioration de la gestion du rappel des cours pour chaque intervenant (Ajout d'un message par le gestionnaire, Envoi aux Testeurs, Mise en pause).
+* Gestion des dossiers CEV
