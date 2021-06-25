@@ -11,7 +11,7 @@
 * Amélioration de la gestion du rappel des cours pour chaque intervenant (Ajout d'un message par le gestionnaire, Envoi aux Testeurs, Mise en pause).
 * Gestion des dossiers CEV
 
-* Mises à jour logicielles : 
+> Mises à jour logicielles : 
 
 > `Rails 6.1 (5.1)`
 > `Ruby 2.7.3 (2.6)`
