@@ -13,9 +13,9 @@
 
 * Mises à jour logicielles : 
 
-`Rails 6.1 (5.1)`
-`Ruby 2.7.3 (2.6)`
-`Postgresql (MySql)`
-`Heroku (Gandi)`
+> `Rails 6.1 (5.1)`
+> `Ruby 2.7.3 (2.6)`
+> `Postgresql (MySql)`
+> `Heroku (Gandi)`
 
 
