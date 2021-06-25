@@ -1,5 +1,3 @@
-# Nouveautés de la v4.2
-
 * Nouveau cours : une fois la date, la durée, la formation et l'intervenant renseignés, la liste des salles se remplie automatiquement et n'affiche que les salles disponibles.
 * Liste des cours : l'Action 'Intervertir' permet d'échanger facilement les intervenants de deux cours.
 * Notification des étudiants quand il y a un changement dans un cours. (Cochez 'Notifier les étudiants ?' lors de la modification du cours).
