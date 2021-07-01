@@ -7,7 +7,8 @@
 * Vue occupation des salles : Regroupement des salles par BLOC (les extérieurs sont regroupés ensemble) et amélioration de l'affichage.
 * Affichage du nombre d'étudiants dans le nom de la formation. Ex: 'MBA FI (10 Et.)'.
 * Amélioration de la gestion du rappel des cours pour chaque intervenant (Ajout d'un message par le gestionnaire, Envoi aux Testeurs, Mise en pause). Amélioration de la présentation du mail.
-* Gestion des dossiers CEV. Permet de gérer, grâce à un Workflow, le dépôt des dossiers de candidatures des intervenants.
+* Gestion des dossiers CEV. Permet de gérer, grâce à un Workflow, le dépôt des dossiers de candidatures des intervenants CEV.
+* Vue 'Cours récemment planifiés' : Affiche les cours 'Planifiés' créés par un utilisateur autre que le gestionnaire des salles et qui sont à confirmer.
 
 
 > Mises à jour logicielles : 
