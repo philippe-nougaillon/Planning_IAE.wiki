@@ -1,2 +1,0 @@
-* Une vue 'Audit des cours' liste les cours planifiés et non encore confirmés, pas créés par Thierry.D (Gestionnaire du Planning).
-* Une alerte affiche dans une bulle rouge le nombre de cours non confirmés, à placer dans les 7 jours.
