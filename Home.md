@@ -1,24 +1,24 @@
 # Journal des mises à jours
 
-# 4.5
+## 4.5
 
 * Un utilisateur connecté peut faire une recherche d'un terme parmi les intitulés des Cours, Formation, Intervenant, UE.
 * Une fonction 'Rappel des cours' permet d'envoyer le rappel des cours du mois suivant à un intervenant choisi.
 * Désactivation des utilisateurs ayants quitté l'établissement.
 * Diverses optimisations et améliorations.
 
-# 4.4
+## 4.4
 
 * Une vue 'Audit des cours' liste les cours planifiés et non encore confirmés, pas créés par Thierry.D (Gestionnaire du Planning).
 * Une alerte affiche dans une bulle rouge le nombre de cours non confirmés, à placer dans les 7 jours.
 
-# 4.3
+## 4.3
 
 * Affichage des salles habituelles par formation et intervenant. Basé sur les données des cours passés. Affiche la Salle et le nombre de cours effectués => D2(20).
 * Quelques corrections et optimisations 
 * Tests automatisés (models & system)
 
-# 4.2
+## 4.2
 
 * Nouveau cours : une fois la date, la durée, la formation et l'intervenant renseignés, la liste des salles se remplie automatiquement et n'affiche que les salles disponibles.
 * Liste des cours : l'Action 'Intervertir' permet d'échanger facilement les intervenants de deux cours.
@@ -32,13 +32,9 @@
 * Gestion des dossiers CEV. Permet de gérer, grâce à un Workflow, le dépôt des dossiers de candidatures des intervenants CEV.
 * Vue 'Cours récemment planifiés' : Affiche les cours 'Planifiés' créés par un utilisateur autre que le gestionnaire des salles et qui sont à confirmer.
 
-
 > Mises à jour logicielles : 
 > `Rails 6.1 (ex: 5.1)`
 > `Ruby 2.7.3 (ex: 2.6)`
 > `Bootstrap 4 (ex: 3)`
 > `Postgresql (ex: MySql)`
 > `Heroku (ex: Gandi)`
-
-
-
