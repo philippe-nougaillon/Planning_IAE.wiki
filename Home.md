@@ -1,4 +1,4 @@
-Journal des mises à jours
+# Journal des mises à jours
 
 # 4.5
 
