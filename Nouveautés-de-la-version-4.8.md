@@ -1,3 +1,0 @@
-Invitations
-Horaires d'ouverture
-Optimisations
