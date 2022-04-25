@@ -1,5 +1,13 @@
 # Journal des mises à jours
 
+## 4.8
+
+* Invitations
+* Horaires d'ouverture
+* Authentification obligatoire
+* Gestion des accès selon le rôle des utilisateurs
+* Conversion des UE
+
 ## 4.5
 
 * Un utilisateur connecté peut faire une recherche d'un terme parmi les intitulés des Cours, Formation, Intervenant, UE.
