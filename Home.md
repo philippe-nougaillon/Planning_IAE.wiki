@@ -1,5 +1,26 @@
 # Journal des mises à jours
 
+## 4.16
+
+* Gestion des inscriptions des étudiants et intervenants pour accès complet au Planning 
+* Ne plus afficher les données nominatives des Intervenants et du détail des cours, pour être en accord avec RGPD 
+
+## 4.14
+
+* Etat récapitulatif des surveillances d'examens
+
+## 4.12
+
+* Notification des changements de cours (envoi emails à tous les étudiants)
+* Affichage des Alertes. Un message apparaît dans le bas des grands écrans couloirs pour informé tous les étudiants. Ce message apparaît aussi dans l'application. Trois couleurs de messages : (Danger, Warning, Info).
+* Import des étudiants : création de comptes d'accès et envoi email avec crédentails 
+* Feuille d’émargement PDF
+* Feuille d’émargement PDF pour les examens
+
+## 4.10
+
+* MailLog : affiche les états (envoyé/ouvert/KO) de tous les emails envoyés par le Planning
+
 ## 4.8
 
 * Invitations
