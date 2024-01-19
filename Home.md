@@ -4,6 +4,10 @@
 
 * Gestion des émargements. Les étudiants signent sur leur portable pour justifier de leur présence.
 
+## 4.20
+
+* Gestion des convocations aux examens. Notification par email.
+
 ## 4.16
 
 * Gestion des inscriptions des étudiants et intervenants pour accès complet au Planning 
