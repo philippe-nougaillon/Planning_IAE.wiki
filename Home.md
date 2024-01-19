@@ -1,5 +1,9 @@
 # Journal des mises à jours
 
+## 4.27
+
+* Gestion des émargements. Les étudiants signent sur leur portable pour justifier de leur présence.
+
 ## 4.16
 
 * Gestion des inscriptions des étudiants et intervenants pour accès complet au Planning 
