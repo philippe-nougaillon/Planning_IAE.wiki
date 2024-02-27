@@ -1,5 +1,12 @@
 # Journal des mises à jours
 
+## 5.0
+
+* Migration vers Ruby 3.3 & Ruby on Rails 7.1.3
+* Actualisation en temps réel des barres de progression des cours
+* Actualisation en temps réel de l'indicateur horaire dans "Occupation des salles"
+* Multiples optimisations du code 
+
 ## 4.27
 
 * Gestion des émargements. Les étudiants signent sur leur portable pour justifier de leur présence.
